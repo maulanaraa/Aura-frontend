@@ -357,8 +357,11 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
               </button>
 
               <button
-                onClick={() => onNavigate('dashboard')}
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-white text-[#111111] font-medium text-sm border border-zinc-200/90 shadow-xs hover:bg-zinc-50 hover:border-zinc-300 hover:shadow-sm transition-all cursor-pointer"
+                type="button"
+                onClick={(e) => {
+                  e.preventDefault();
+                }}
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-white text-[#111111] font-medium text-sm border border-zinc-200/90 shadow-xs hover:bg-zinc-50 hover:border-zinc-300 hover:shadow-sm hover:scale-[1.02] active:scale-[0.98] transition-all cursor-pointer select-none"
               >
                 <div className="w-4 h-4 rounded-full bg-zinc-100 flex items-center justify-center">
                   <Play className="w-2 h-2 text-zinc-900 fill-zinc-900 ml-0.5" />
