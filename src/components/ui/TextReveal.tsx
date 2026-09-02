@@ -54,7 +54,7 @@ export const ScrollTextReveal: React.FC<TextRevealProps> = ({
       className={`relative h-[220vh] ${className}`}
     >
       {/* Sticky container that stays fixed in viewport while scrolling through parent height */}
-      <div className="sticky top-[28vh] flex flex-col justify-center items-center bg-transparent text-zinc-900 z-10 px-4">
+      <div className="sticky top-[32vh] flex flex-col justify-center items-center bg-transparent text-zinc-900 z-10 px-4">
         <div className="max-w-4xl mx-auto px-6 sm:px-8 space-y-6 text-center">
           {/* Badge Pill */}
           <div className="flex justify-center">

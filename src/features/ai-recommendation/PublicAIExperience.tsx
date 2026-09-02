@@ -2435,37 +2435,6 @@ export const PublicAIExperience: React.FC<PublicAIExperienceProps> = ({
                               Skin <strong className="text-[#18181B]">{customerName || 'You'}</strong> is classified as <strong className="text-[#F6559C]">{scanResult.personalColor} {scanResult.undertone}</strong> with a {scanResult.faceShape} face shape. {scanResult.matchSummary || `Product recommendations have been tailored to your ${scanResult.skinTone} skin tone.`}
                             </p>
                           </motion.div>
-
-                          {/* 5. Direct CTA Card to View Curated Product Recommendations */}
-                          <motion.div
-                            initial={{ opacity: 0, y: 16 }}
-                            animate={{ opacity: 1, y: 0 }}
-                            transition={{ duration: 0.5, delay: 2.3, ease: 'easeOut' }}
-                            className="pt-1"
-                          >
-                            <button
-                              onClick={() => setShowRecommendations(true)}
-                              className="w-full p-4 sm:p-5 rounded-[24px] bg-[#18181B] hover:bg-[#27272A] text-white flex items-center justify-between shadow-xl hover:shadow-2xl transition-all hover:scale-[1.01] active:scale-98 cursor-pointer group"
-                            >
-                              <div className="flex items-center gap-3.5 text-left">
-                                <div className="w-10 h-10 rounded-2xl bg-white/10 flex items-center justify-center text-white shrink-0">
-                                  <Sparkles className="w-5 h-5 text-[#F6559C]" />
-                                </div>
-                                <div>
-                                  <span className="text-[10px] font-bold uppercase tracking-wider text-[#FF73B6] block">
-                                    Curated Recommendations
-                                  </span>
-                                  <h4 className="text-xs sm:text-sm font-bold text-white leading-snug">
-                                    Lihat {getRelevantProducts().length} Produk Rekomendasi Sesuai Tone & Preferensi Anda
-                                  </h4>
-                                </div>
-                              </div>
-                              <div className="flex items-center gap-1.5 text-xs font-bold text-white/90 group-hover:translate-x-1 transition-transform shrink-0 pl-3">
-                                <span>Buka</span>
-                                <ArrowRight className="w-4 h-4" />
-                              </div>
-                            </button>
-                          </motion.div>
                         </>
                       )}
                         </>

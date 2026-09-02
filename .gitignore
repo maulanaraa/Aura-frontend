@@ -33,3 +33,5 @@ Thumbs.db
 graphify-out/
 node-compile-cache/
 *.hm
+.vercel
+.env*

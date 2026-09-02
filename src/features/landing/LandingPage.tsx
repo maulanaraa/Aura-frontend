@@ -130,14 +130,15 @@ const DEMO_SKIN_PROFILES = [
     id: 'medium-warm',
     name: 'Medium Peach',
     label: '✨ Medium Warm',
-    image: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80&w=600',
-    shade: 'Shade #220 (Peach Warm)',
+    swatch: '#E49F7D',
+    image: '/image/Radiant Portrait.png',
+    shade: '22N Light Ivory (Warm Peach)',
     matchConfidence: '98.8%',
-    product: 'Luminous Silk Foundation',
-    productImage: 'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&q=80&w=200',
-    brand: 'Armani Beauty',
-    price: '$69',
-    commission: '$10.35 (15%)',
+    product: 'Colorfit Perfect Glow Cushion',
+    productImage: 'https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&q=80&w=400',
+    brand: 'Wardah',
+    price: 'Rp 180.000',
+    commission: 'Rp 27.000 (15%)',
     undertone: 'Golden Peach',
     skinType: 'Combination / Normal',
   },
@@ -145,14 +146,15 @@ const DEMO_SKIN_PROFILES = [
     id: 'fair-cool',
     name: 'Fair Rosy',
     label: '🌸 Fair Cool',
-    image: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=600',
-    shade: 'Shade #110 (Porcelain Pink)',
+    swatch: '#F6D3C8',
+    image: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=800',
+    shade: 'N10 Silk (Porcelain Rosy)',
     matchConfidence: '99.4%',
-    product: "Soft'Lit Luminous Foundation",
-    productImage: 'https://images.unsplash.com/photo-1631729371254-42c2892f0e6e?auto=format&fit=crop&q=80&w=200',
-    brand: 'Fenty Beauty',
-    price: '$40',
-    commission: '$8.00 (20%)',
+    product: 'Hydra Stay Glow Fluid Foundation',
+    productImage: 'https://images.unsplash.com/photo-1631729371254-42c2892f0e6e?auto=format&fit=crop&q=80&w=400',
+    brand: 'Make Over',
+    price: 'Rp 195.000',
+    commission: 'Rp 39.000 (20%)',
     undertone: 'Cool Rosy',
     skinType: 'Dry & Sensitive',
   },
@@ -160,14 +162,15 @@ const DEMO_SKIN_PROFILES = [
     id: 'deep-rich',
     name: 'Deep Espresso',
     label: '🍯 Deep Rich',
-    image: 'https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&q=80&w=600',
-    shade: 'Shade #450 (Espresso Warm)',
+    swatch: '#5A3525',
+    image: 'https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&q=80&w=800',
+    shade: 'W04 Coco (Warm Honey)',
     matchConfidence: '97.9%',
-    product: 'Soft Matte Longwear Foundation',
-    productImage: 'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&q=80&w=200',
-    brand: 'NARS Beauty',
-    price: '$50',
-    commission: '$9.00 (18%)',
+    product: 'Copy Paste Breathable Mesh Cushion',
+    productImage: 'https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&q=80&w=400',
+    brand: 'Somethinc',
+    price: 'Rp 185.000',
+    commission: 'Rp 33.300 (18%)',
     undertone: 'Deep Neutral-Warm',
     skinType: 'Oily & Blemish Prone',
   },
@@ -284,7 +287,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
       <PremiumLoader isVisible={isInitialLoading} theme="light" />
 
       {/* HIGH-END LUXURY HERO SECTION */}
-      <section className="relative pt-24 pb-24 lg:pt-32 lg:pb-36 overflow-hidden border-b border-pink-100/40 bg-[#FFF8FC]">
+      <section className="relative pt-24 pb-0 lg:pt-32 overflow-hidden border-b border-pink-100/40 bg-[#FFF8FC]">
 
         {/* Soft Dreamy Pastel Cloud Background Image */}
         <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
@@ -311,7 +314,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
               initial={{ opacity: 0, y: -12 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6 }}
-              className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-[#FF73B6]/60 text-xs font-semibold text-[#27272A] shadow-[0_4px_7px_rgba(0,0,0,0.08)] tracking-wide"
+              className="inline-flex items-center gap-2 px-4.5 py-1.5 rounded-full bg-gradient-to-r from-white/75 via-white/55 to-white/40 backdrop-blur-2xl text-xs font-bold text-zinc-900 shadow-[0_12px_30px_rgba(255,115,182,0.15)] tracking-wide select-none"
             >
               <Sparkles className="w-3.5 h-3.5 text-[#FF73B6]" />
               <span>AI-Powered Beauty Recommendation</span>
@@ -325,10 +328,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
               className="text-3xl sm:text-4xl lg:text-[48px] font-semibold text-[#111111] tracking-[-0.03em] leading-[1.12] font-sans"
             >
               Discover Your Perfect <br className="hidden sm:inline" />
-              Beauty Match{' '}
-              <span className="bg-gradient-to-r from-[#FF73B6] via-[#d66df2] to-[#C786FF] bg-clip-text text-transparent font-semibold">
-                in Seconds.
-              </span>
+              Beauty Match in Seconds.
             </motion.h1>
 
             {/* DESCRIPTION */}
@@ -397,14 +397,14 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
           </div>
 
           {/* MAIN VISUAL STAGE - FLOATING IPHONE PRO + GLASS FLOATING CARDS */}
-          <div className="mt-14 sm:mt-18 lg:mt-22 relative max-w-[1050px] mx-auto">
+          <div className="mt-14 sm:mt-18 lg:mt-20 relative max-w-[1180px] mx-auto">
 
             <div className="relative flex items-center justify-center">
 
               {/* LEFT FLOATING GLASS CARDS WITH PARALLAX & AMBIENT FLOAT */}
               <motion.div
                 style={{ y: leftParallax }}
-                className="hidden lg:flex flex-col gap-5 absolute left-0 lg:left-4 xl:left-8 top-4 z-30"
+                className="hidden lg:flex flex-col gap-5 absolute left-0 lg:-left-2 xl:left-4 top-4 z-30"
               >
                 {/* LEFT CARD: Skin Analysis */}
                 <motion.div
@@ -415,10 +415,10 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
                     x: { delay: 0.5, duration: 0.8 },
                     y: { duration: 4, repeat: Infinity, ease: 'easeInOut' }
                   }}
-                  className="bg-white/80 backdrop-blur-2xl border border-white/90 rounded-[24px] p-4.5 shadow-[0_20px_50px_rgba(199,134,255,0.12)] max-w-[220px] space-y-3"
+                  className="bg-gradient-to-br from-white/75 via-white/55 to-white/40 backdrop-blur-2xl rounded-[24px] p-4.5 shadow-[0_20px_45px_rgba(199,134,255,0.14),0_4px_16px_rgba(0,0,0,0.03)] max-w-[220px] space-y-3"
                 >
-                  <div className="flex items-center gap-2.5 pb-2 border-b border-zinc-100/80">
-                    <div className="w-7 h-7 rounded-xl bg-[#FF73B6]/10 text-[#FF73B6] flex items-center justify-center shrink-0">
+                  <div className="flex items-center gap-2.5 pb-2">
+                    <div className="w-7 h-7 rounded-xl bg-[#FF73B6]/15 backdrop-blur-sm text-[#FF73B6] flex items-center justify-center shrink-0">
                       <Target className="w-4 h-4" />
                     </div>
                     <span className="text-xs font-bold text-[#111111]">Skin Analysis</span>
@@ -426,27 +426,27 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
 
                   <div className="space-y-2 text-xs font-medium text-[#6B7280]">
                     <div className="flex items-center gap-2">
-                      <div className="w-4 h-4 rounded-full bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0">
+                      <div className="w-4 h-4 rounded-full bg-emerald-500/15 text-emerald-600 flex items-center justify-center shrink-0">
                         <Check className="w-2.5 h-2.5 stroke-[3]" />
                       </div>
-                      <span className="text-zinc-800">Warm Undertone</span>
+                      <span className="text-zinc-800 font-semibold">Warm Undertone</span>
                     </div>
                     <div className="flex items-center gap-2">
-                      <div className="w-4 h-4 rounded-full bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0">
+                      <div className="w-4 h-4 rounded-full bg-emerald-500/15 text-emerald-600 flex items-center justify-center shrink-0">
                         <Check className="w-2.5 h-2.5 stroke-[3]" />
                       </div>
-                      <span className="text-zinc-800">Combination Skin</span>
+                      <span className="text-zinc-800 font-semibold">Combination Skin</span>
                     </div>
                     <div className="flex items-center gap-2">
-                      <div className="w-4 h-4 rounded-full bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0">
+                      <div className="w-4 h-4 rounded-full bg-emerald-500/15 text-emerald-600 flex items-center justify-center shrink-0">
                         <Check className="w-2.5 h-2.5 stroke-[3]" />
                       </div>
-                      <span className="text-zinc-800">Medium Tone</span>
+                      <span className="text-zinc-800 font-semibold">Medium Tone</span>
                     </div>
                   </div>
 
-                  <div className="pt-2 border-t border-zinc-100/80 flex items-center justify-between">
-                    <span className="text-[11px] text-[#6B7280] font-medium">Confidence</span>
+                  <div className="pt-2 flex items-center justify-between">
+                    <span className="text-[11px] text-zinc-600 font-medium">Confidence</span>
                     <span className="text-base font-black bg-gradient-to-r from-[#FF73B6] to-[#C786FF] bg-clip-text text-transparent">96%</span>
                   </div>
                 </motion.div>
@@ -460,15 +460,15 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
                     x: { delay: 0.7, duration: 0.8 },
                     y: { duration: 4.5, repeat: Infinity, ease: 'easeInOut', delay: 0.4 }
                   }}
-                  className="bg-white/80 backdrop-blur-2xl border border-white/90 rounded-[24px] p-4 shadow-[0_20px_50px_rgba(199,134,255,0.12)] max-w-[200px] flex items-center gap-3.5"
+                  className="bg-gradient-to-br from-white/75 via-white/55 to-white/40 backdrop-blur-2xl rounded-[24px] p-4 shadow-[0_20px_45px_rgba(199,134,255,0.14),0_4px_16px_rgba(0,0,0,0.03)] max-w-[200px] flex items-center gap-3.5"
                 >
-                  <div className="w-10 h-10 rounded-2xl bg-[#C786FF]/10 text-[#C786FF] flex items-center justify-center shrink-0">
+                  <div className="w-10 h-10 rounded-2xl bg-[#C786FF]/15 backdrop-blur-sm text-[#C786FF] flex items-center justify-center shrink-0">
                     <Sparkles className="w-5 h-5" />
                   </div>
                   <div>
                     <p className="text-xl font-black text-[#111111] leading-none">98%</p>
                     <p className="text-[11px] font-bold text-[#FF73B6] pt-0.5">AI Accuracy</p>
-                    <p className="text-[9px] text-[#6B7280]">Precision Match</p>
+                    <p className="text-[9px] text-zinc-600 font-medium">Precision Match</p>
                   </div>
                 </motion.div>
 
@@ -483,7 +483,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
                   }}
                   className="self-start ml-1"
                 >
-                  <div className="px-4 py-2 rounded-2xl bg-white/80 backdrop-blur-2xl border border-white/90 shadow-[0_15px_35px_rgba(199,134,255,0.15)] text-xs font-semibold text-[#C786FF] flex items-center gap-2">
+                  <div className="px-4 py-2 rounded-2xl bg-gradient-to-r from-white/75 via-white/55 to-white/40 backdrop-blur-2xl shadow-[0_12px_30px_rgba(199,134,255,0.15)] text-xs font-bold text-[#C786FF] flex items-center gap-2">
                     <Sparkles className="w-3.5 h-3.5 text-[#C786FF]" />
                     <span>AI Ready</span>
                   </div>
@@ -496,19 +496,19 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
                 initial={{ opacity: 0, y: 40 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.4, duration: 0.8 }}
-                className="relative z-20 flex justify-center"
+                className="relative z-20 flex justify-center items-end"
               >
                 <img
                   src={iphoneScanImg}
                   alt="iPhone AI Skin Scan Preview"
-                  className="w-[365px] max-w-full h-auto object-contain drop-shadow-2xl mx-auto"
+                  className="w-[480px] sm:w-[540px] lg:w-[600px] xl:w-[640px] max-w-full h-auto object-contain drop-shadow-2xl mx-auto block -mb-1"
                 />
               </motion.div>
 
               {/* RIGHT FLOATING GLASS CARDS WITH PARALLAX & AMBIENT FLOAT */}
               <motion.div
                 style={{ y: rightParallax }}
-                className="hidden lg:flex flex-col gap-6 absolute right-0 lg:right-4 xl:right-8 top-6 z-30"
+                className="hidden lg:flex flex-col gap-6 absolute right-0 lg:-right-2 xl:right-4 top-6 z-30"
               >
                 {/* TOP RIGHT FLOATING BADGE: BEST MATCH */}
                 <motion.div
@@ -521,7 +521,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
                   }}
                   className="self-end mr-2"
                 >
-                  <div className="px-4 py-1.5 rounded-full bg-white/80 border border-white/90 shadow-[0_15px_35px_rgba(199,134,255,0.15)] backdrop-blur-2xl text-xs font-semibold text-[#FF73B6] flex items-center gap-1.5">
+                  <div className="px-4 py-1.5 rounded-full bg-gradient-to-r from-white/75 via-white/55 to-white/40 backdrop-blur-2xl shadow-[0_12px_30px_rgba(255,115,182,0.15)] text-xs font-bold text-[#FF73B6] flex items-center gap-1.5">
                     <Sparkles className="w-3.5 h-3.5 text-[#FF73B6]" />
                     <span>Best Match</span>
                   </div>
@@ -536,9 +536,9 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
                     x: { delay: 0.6, duration: 0.8 },
                     y: { duration: 4.2, repeat: Infinity, ease: 'easeInOut', delay: 0.3 }
                   }}
-                  className="bg-white/80 backdrop-blur-2xl border border-white/90 rounded-[24px] p-4.5 shadow-[0_20px_50px_rgba(199,134,255,0.12)] max-w-[230px] space-y-3"
+                  className="bg-gradient-to-br from-white/75 via-white/55 to-white/40 backdrop-blur-2xl rounded-[24px] p-4.5 shadow-[0_20px_45px_rgba(199,134,255,0.14),0_4px_16px_rgba(0,0,0,0.03)] max-w-[230px] space-y-3"
                 >
-                  <div className="flex items-center gap-2 pb-1 border-b border-zinc-100/80">
+                  <div className="flex items-center gap-2 pb-1">
                     <Wand2 className="w-4 h-4 text-[#FF73B6]" />
                     <span className="text-xs font-bold text-[#111111]">Recommended Product</span>
                   </div>
@@ -547,11 +547,11 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
                     <img
                       src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&q=80&w=200"
                       alt="Maybelline Fit Me Foundation"
-                      className="w-12 h-14 object-cover rounded-xl border border-zinc-100 shrink-0 bg-zinc-50"
+                      className="w-12 h-14 object-cover rounded-xl shrink-0 bg-zinc-50 shadow-xs"
                     />
                     <div className="space-y-0.5">
                       <p className="text-xs font-bold text-[#111111] leading-tight">Maybelline Fit Me Foundation</p>
-                      <span className="inline-block px-2 py-0.5 rounded-md bg-[#FF73B6]/10 text-[#FF73B6] text-[10px] font-bold">
+                      <span className="inline-block px-2 py-0.5 rounded-md bg-[#FF73B6]/15 backdrop-blur-xs text-[#FF73B6] text-[10px] font-bold">
                         97% Match
                       </span>
                     </div>
@@ -559,7 +559,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
 
                   <button
                     onClick={() => onNavigate('public-recommendation')}
-                    className="w-full text-center text-xs font-semibold text-[#FF73B6] hover:underline flex items-center justify-center gap-1 pt-0.5 cursor-pointer"
+                    className="w-full text-center text-xs font-bold text-[#FF73B6] hover:text-pink-600 hover:underline flex items-center justify-center gap-1 pt-0.5 cursor-pointer transition-colors"
                   >
                     <span>View Product</span>
                     <span>→</span>
@@ -575,20 +575,20 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
                     x: { delay: 0.7, duration: 0.8 },
                     y: { duration: 4.8, repeat: Infinity, ease: 'easeInOut', delay: 0.6 }
                   }}
-                  className="bg-white/80 backdrop-blur-2xl border border-white/90 rounded-[24px] p-4 shadow-[0_20px_50px_rgba(199,134,255,0.12)] max-w-[220px] flex items-center gap-3"
+                  className="bg-gradient-to-br from-white/75 via-white/55 to-white/40 backdrop-blur-2xl rounded-[24px] p-4 shadow-[0_20px_45px_rgba(199,134,255,0.14),0_4px_16px_rgba(0,0,0,0.03)] max-w-[220px] flex items-center gap-3"
                 >
                   <img
                     src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=120"
                     alt="Sarah Beauty"
-                    className="w-10 h-10 rounded-full object-cover border border-pink-200 shrink-0 shadow-xs"
+                    className="w-10 h-10 rounded-full object-cover shrink-0 shadow-xs"
                   />
                   <div>
-                    <p className="text-[10px] text-[#6B7280] font-medium leading-none">Recommended by</p>
+                    <p className="text-[10px] text-zinc-600 font-medium leading-none">Recommended by</p>
                     <div className="flex items-center gap-1 pt-0.5">
                       <p className="text-xs font-bold text-[#111111]">Sarah Beauty</p>
                       <div className="w-3.5 h-3.5 rounded-full bg-blue-500 text-white flex items-center justify-center text-[8px] font-bold">✓</div>
                     </div>
-                    <p className="text-[10px] text-[#6B7280] pt-0.5"><strong className="text-emerald-600 font-semibold">Verified Creator</strong> · 2,431 Purchases</p>
+                    <p className="text-[10px] text-zinc-600 pt-0.5"><strong className="text-emerald-600 font-semibold">Verified Creator</strong> · 2,431 Purchases</p>
                   </div>
                 </motion.div>
 
@@ -602,7 +602,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
       </section>
 
       {/* ABOUT US SECTION - STICKY SCROLL-TRIGGERED TEXT REVEAL */}
-      <section id="about" ref={aboutContainerRef} className="scroll-mt-20 relative bg-gradient-to-b from-white via-zinc-50/50 to-white">
+      <section id="about" ref={aboutContainerRef} className="scroll-mt-20 relative pt-24 sm:pt-32 lg:pt-40 bg-gradient-to-b from-white via-zinc-50/50 to-white">
         
         {/* Absolute wrapper allows sticky child to stick across the full height of the section without pushing content */}
         <motion.div 
@@ -693,66 +693,65 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.7 }}
-            className="max-w-5xl mx-auto rounded-3xl p-3 sm:p-5 bg-white border border-zinc-200 shadow-xl relative"
+            className="max-w-5xl mx-auto rounded-3xl p-6 sm:p-8 lg:p-10 bg-[#FFF9FB] text-zinc-900 overflow-hidden relative"
           >
-            <div className="bg-[#0F0F11] rounded-2xl p-6 sm:p-8 text-white overflow-hidden relative">
-              <div className="absolute -top-24 -right-24 w-96 h-96 bg-[#F26CA7]/20 rounded-full blur-3xl pointer-events-none" />
+            <div className="absolute -top-24 -right-24 w-96 h-96 bg-[#F26CA7]/10 rounded-full blur-3xl pointer-events-none" />
 
-              <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
-                <div className="md:col-span-5 space-y-4">
-                  <div className="flex items-center gap-2">
-                    <Sparkles className="w-4 h-4 text-[#F26CA7]" />
-                    <span className="text-xs font-bold text-[#FFB6D9] uppercase tracking-wider">Shade & Undertone Matcher</span>
+            <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-center relative z-10">
+              <div className="md:col-span-5 space-y-4">
+                <div className="flex items-center gap-2">
+                  <Sparkles className="w-4 h-4 text-[#F26CA7]" />
+                  <span className="text-xs font-bold text-[#F26CA7] uppercase tracking-wider">Shade & Undertone Matcher</span>
+                </div>
+
+                <h3 className="text-lg sm:text-xl lg:text-[24px] font-semibold text-zinc-950 tracking-tight leading-snug">AI Foundation & Skincare Diagnostics</h3>
+                <p className="text-xs text-zinc-500 leading-relaxed">
+                  Followers capture or upload a selfie. Aura measures facial undertones, skin depth, and hydration parameters in seconds to recommend the exact shade.
+                </p>
+
+                {/* Skin Profile Selector Pills */}
+                <div className="space-y-1.5 pt-1">
+                  <span className="text-[11px] font-semibold text-zinc-400 uppercase tracking-wider block">
+                    Select Demo Profile:
+                  </span>
+                  <div className="flex flex-wrap gap-2">
+                    {DEMO_SKIN_PROFILES.map((profile) => (
+                      <button
+                        key={profile.id}
+                        onClick={() => triggerScan(profile.id)}
+                        className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 cursor-pointer ${activeProfileId === profile.id
+                            ? 'bg-[#F26CA7] text-white'
+                            : 'bg-white text-zinc-700 hover:bg-zinc-50'
+                          }`}
+                      >
+                        <span>{profile.label}</span>
+                      </button>
+                    ))}
                   </div>
+                </div>
 
-                  <h3 className="text-lg sm:text-xl lg:text-[24px] font-semibold tracking-tight leading-snug">AI Foundation & Skincare Diagnostics</h3>
-                  <p className="text-xs text-zinc-400 leading-relaxed">
-                    Followers capture or upload a selfie. Aura measures facial undertones, skin depth, and hydration parameters in seconds to recommend the exact shade.
-                  </p>
-
-                  {/* Skin Profile Selector Pills */}
-                  <div className="space-y-1.5 pt-1">
-                    <span className="text-[11px] font-semibold text-zinc-400 uppercase tracking-wider block">
-                      Select Demo Profile:
+                {/* Real-time Analysis Card */}
+                <div className="p-4 rounded-2xl bg-white/90 space-y-2.5 relative overflow-hidden">
+                  <div className="flex justify-between items-center text-xs">
+                    <span className="text-zinc-500">Detected Skin Tone:</span>
+                    <span className="font-bold text-[#F26CA7]">{activeProfile.name} ({activeProfile.undertone})</span>
+                  </div>
+                  <div className="flex justify-between items-center text-xs">
+                    <span className="text-zinc-500">Match Precision:</span>
+                    <span className="font-bold text-emerald-600 flex items-center gap-1">
+                      <Sparkles className="w-3 h-3" />
+                      {activeProfile.matchConfidence}
                     </span>
-                    <div className="flex flex-wrap gap-2">
-                      {DEMO_SKIN_PROFILES.map((profile) => (
-                        <button
-                          key={profile.id}
-                          onClick={() => triggerScan(profile.id)}
-                          className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 ${activeProfileId === profile.id
-                              ? 'bg-[#F26CA7] text-white shadow-md scale-102 ring-2 ring-[#FFB6D9]/50'
-                              : 'bg-zinc-900 text-zinc-300 hover:bg-zinc-800 border border-zinc-800'
-                            }`}
-                        >
-                          <span>{profile.label}</span>
-                        </button>
-                      ))}
-                    </div>
                   </div>
-
-                  {/* Real-time Analysis Card */}
-                  <div className="p-4 rounded-2xl bg-zinc-900/90 border border-zinc-800 space-y-2.5 relative overflow-hidden">
-                    <div className="flex justify-between items-center text-xs">
-                      <span className="text-zinc-400">Detected Skin Tone:</span>
-                      <span className="font-bold text-[#FFB6D9]">{activeProfile.name} ({activeProfile.undertone})</span>
-                    </div>
-                    <div className="flex justify-between items-center text-xs">
-                      <span className="text-zinc-400">Match Precision:</span>
-                      <span className="font-bold text-emerald-400 flex items-center gap-1">
-                        <Sparkles className="w-3 h-3" />
-                        {activeProfile.matchConfidence}
-                      </span>
-                    </div>
 
                     {/* Progress Bar */}
                     {isScanning && (
                       <div className="pt-2">
-                        <div className="flex justify-between text-[10px] text-zinc-400 mb-1 font-mono">
+                        <div className="flex justify-between text-[10px] text-zinc-500 mb-1 font-mono">
                           <span>AI Scanning Facial Geometry...</span>
                           <span>{scanProgress}%</span>
                         </div>
-                        <div className="w-full h-1.5 bg-zinc-800 rounded-full overflow-hidden">
+                        <div className="w-full h-1.5 bg-pink-100/60 rounded-full overflow-hidden">
                           <motion.div
                             className="h-full bg-gradient-to-r from-[#F26CA7] to-[#FFB6D9]"
                             style={{ width: `${scanProgress}%` }}
@@ -772,47 +771,35 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
                     initial={{ opacity: 0, scale: 0.96 }}
                     animate={{ opacity: 1, scale: 1 }}
                     transition={{ duration: 0.3 }}
-                    className="w-full max-w-sm rounded-2xl bg-white text-zinc-900 p-5 shadow-2xl border border-zinc-200 space-y-4 relative"
+                    className="w-full max-w-sm rounded-2xl bg-white text-zinc-900 p-5 space-y-4 relative"
                   >
-                    {/* Floating Match Badge */}
-                    <motion.div
-                      initial={{ opacity: 0, y: -10, scale: 0.8 }}
-                      animate={{ opacity: 1, y: 0, scale: 1 }}
-                      transition={{ delay: 0.2 }}
-                      className="absolute -top-3 -right-3 z-30 bg-gradient-to-r from-[#F26CA7] to-[#e05593] text-white text-[11px] font-extrabold px-3 py-1.5 rounded-full shadow-lg flex items-center gap-1.5 border border-white/40"
-                    >
-                      <Sparkles className="w-3.5 h-3.5" />
-                      <span>{activeProfile.matchConfidence} Match!</span>
-                    </motion.div>
-
                     <div className="flex items-center gap-3">
                       <img
-                        src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=200"
+                        src="/image/Contemplative Portrait.png"
                         alt="Creator"
-                        className="w-11 h-11 rounded-full object-cover border-2 border-[#F26CA7]"
+                        className="w-11 h-11 rounded-full object-cover object-top"
                       />
                       <div>
                         <h4 className="text-xs font-bold text-zinc-900">@katebeautyglow</h4>
-                        <p className="text-[10px] text-zinc-500 font-medium">Kate's AI Shade Matcher ✨</p>
+                        <p className="text-[10px] text-zinc-500 font-medium">Kate's AI Shade Matcher</p>
                       </div>
                     </div>
 
-                    {/* Selfie Preview + Animated Laser Line */}
-                    <div className="relative rounded-xl overflow-hidden bg-zinc-100 aspect-4/3 flex items-center justify-center group shadow-inner">
+                    {/* Selfie Preview + Animated White Laser Line */}
+                    <div className="relative rounded-xl overflow-hidden bg-zinc-100 aspect-4/3 flex items-center justify-center">
                       <img
                         src={activeProfile.image}
                         alt="Selfie scan"
-                        className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                        className="w-full h-full object-cover object-[50%_10%]"
                       />
 
-                      {/* Continuous Slow Laser Scanner Animation Line */}
+                      {/* Continuous Slow White Laser Scanner Animation Line */}
                       <motion.div
-                        className="absolute left-0 right-0 h-1.5 bg-gradient-to-r from-transparent via-[#F26CA7] to-transparent shadow-[0_0_22px_#F26CA7] z-20 pointer-events-none"
+                        className="absolute left-0 right-0 h-1.5 bg-gradient-to-r from-transparent via-white to-transparent shadow-[0_0_22px_rgba(255,255,255,0.95)] z-20 pointer-events-none"
                         initial={{ top: '0%' }}
                         animate={{ top: ['0%', '100%', '0%'] }}
                         transition={{ repeat: Infinity, duration: 4, ease: 'easeInOut' }}
                       />
-                      <div className="absolute inset-0 border-2 border-[#F26CA7]/50 rounded-xl pointer-events-none" />
                     </div>
 
                     {/* Dynamic Matched Product Card */}
@@ -822,13 +809,13 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
                         initial={{ opacity: 0, y: 10 }}
                         animate={{ opacity: 1, y: 0 }}
                         exit={{ opacity: 0, y: -10 }}
-                        className="p-3 bg-zinc-50 rounded-xl border border-zinc-200/80 flex items-center justify-between gap-3 shadow-2xs hover:border-[#F26CA7]/40 transition-colors"
+                        className="p-3 bg-zinc-50/80 rounded-xl flex items-center justify-between gap-3 transition-colors"
                       >
                         <div className="flex items-center gap-2.5 min-w-0">
                           <img
                             src={activeProfile.productImage}
                             alt={activeProfile.product}
-                            className="w-11 h-11 rounded-lg object-cover border border-zinc-200 shrink-0"
+                            className="w-11 h-11 rounded-lg object-cover shrink-0"
                           />
                           <div className="min-w-0">
                             <p className="text-[9px] text-[#F26CA7] font-bold uppercase tracking-wider">Top Matched Product</p>
@@ -836,7 +823,10 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
                             <p className="text-[10px] text-zinc-500">{activeProfile.brand}</p>
                           </div>
                         </div>
-                        <span className="px-3 py-1.5 text-xs font-bold bg-[#F26CA7] text-white rounded-xl shadow-xs shrink-0 flex items-center gap-1 hover:bg-[#e05593] transition-colors cursor-pointer">
+                        <span 
+                          onClick={() => onNavigate('public-recommendation')}
+                          className="px-3 py-1.5 text-xs font-bold bg-[#F26CA7] text-white rounded-xl shrink-0 flex items-center gap-1 hover:bg-[#e05593] transition-colors cursor-pointer"
+                        >
                           Buy {activeProfile.price} →
                         </span>
                       </motion.div>
@@ -844,7 +834,6 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
                   </motion.div>
                 </div>
               </div>
-            </div>
           </motion.div>
         </div>
       </section>
@@ -1095,7 +1084,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
             <div className="lg:col-span-4 flex justify-center py-4 lg:py-0">
               <div className="relative w-full max-w-[280px] sm:max-w-[320px] transform hover:scale-[1.02] transition-transform duration-500 flex justify-center">
                 <img
-                  src={iphoneScanImg}
+                  src="/image/Iphone-AI-Scann2.png"
                   alt="Aura AI Phone Scan"
                   className="w-full h-auto object-contain drop-shadow-[0_20px_50px_rgba(242,108,167,0.25)]"
                 />
@@ -1489,7 +1478,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
       </section>
 
       {/* CTA BANNER */}
-      <section className="relative py-16 sm:py-24 lg:py-28 border-t border-pink-100/40 bg-[#FFF8FC]">
+      <section className="relative pt-12 sm:pt-16 lg:pt-20 pb-0 border-t border-pink-100/40 bg-[#FFF8FC] overflow-visible">
         {/* Soft Dreamy Pastel Cloud Background Image */}
         <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
           <img
@@ -1505,8 +1494,8 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
             
-            {/* Left Column: Heading, Subtitle & CTA Button */}
-            <div className="lg:col-span-7 space-y-6 text-left">
+            {/* Left Column: Heading, Subtitle & CTA Button (Vertically Centered) */}
+            <div className="lg:col-span-7 space-y-6 text-left py-8 sm:py-12 lg:py-14 self-center">
               <h2 className="text-3xl sm:text-4xl lg:text-[42px] font-bold text-zinc-900 tracking-tight leading-[1.15]">
                 Ready to Multiply Your Beauty Affiliate Earnings?
               </h2>
@@ -1518,21 +1507,20 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
                   onClick={() => onNavigate('register')}
                   variant="primary"
                   size="lg"
-                  icon={<Sparkles className="w-5 h-5 text-white" />}
-                  className="bg-[#F26CA7] hover:bg-[#E05B96] text-white font-semibold px-8 py-4 text-base rounded-2xl shadow-lg shadow-pink-500/25 transition-all transform hover:-translate-y-0.5 cursor-pointer"
+                  className="bg-[#27272A] hover:bg-zinc-800 text-white font-semibold px-8 py-4 text-base rounded-2xl shadow-lg shadow-zinc-900/15 transition-all transform hover:-translate-y-0.5 cursor-pointer"
                 >
                   Launch Your AI Page Now
                 </Button>
               </div>
             </div>
 
-            {/* Right Column: Phone Mockup with Upward Negative Margin Overlap */}
-            <div className="lg:col-span-5 flex justify-center lg:justify-end">
-              <div className="relative w-full max-w-[300px] sm:max-w-[340px] -mt-16 sm:-mt-24 lg:-mt-48 transform hover:scale-[1.02] transition-transform duration-500 flex justify-center z-20">
+            {/* Right Column: Phone Mockup Flush to Bottom Edge with Upward Overlap */}
+            <div className="lg:col-span-5 flex justify-center lg:justify-end items-end self-end">
+              <div className="relative w-full max-w-[380px] sm:max-w-[440px] lg:max-w-[480px] xl:max-w-[520px] -mt-16 sm:-mt-24 lg:-mt-36 xl:-mt-44 flex justify-center z-20 items-end">
                 <img
                   src={iphoneScanImg}
                   alt="Aura AI Phone Scan"
-                  className="w-full h-auto object-contain drop-shadow-[0_25px_60px_rgba(242,108,167,0.3)]"
+                  className="w-full h-auto object-contain block drop-shadow-[0_25px_60px_rgba(242,108,167,0.3)] mb-0"
                 />
               </div>
             </div>
@@ -1541,14 +1529,14 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
         </div>
       </section>
 
-      {/* FOOTER - REDESIGNED MATCHING REFERENCE IMAGE */}
-      <footer className="relative bg-[#050507] text-zinc-400 pt-16 sm:pt-20 pb-10 overflow-hidden">
-        {/* Pink Glow Light Effect on Bottom Right */}
-        <div className="absolute right-0 bottom-0 w-[500px] h-[350px] bg-gradient-to-tl from-[#F26CA7]/30 via-pink-600/15 to-transparent blur-3xl pointer-events-none z-0" />
+      {/* FOOTER - DARK WITH SOFT PINK GRADIENT GLOW */}
+      <footer className="relative z-30 bg-[#050507] text-zinc-400 pt-16 sm:pt-20 pb-10 overflow-hidden">
+        {/* Soft Pink Glow Light Effect on Bottom Right */}
+        <div className="absolute right-0 bottom-0 w-[550px] h-[400px] bg-gradient-to-tl from-[#FFB6D9]/25 via-[#F26CA7]/15 to-transparent blur-3xl pointer-events-none z-0" />
 
-        {/* Faint Pink "aura" Watermark Text in Bottom Right Corner */}
-        <div className="absolute right-[-20px] bottom-[-20px] pointer-events-none select-none z-0 opacity-15">
-          <span className="text-[140px] sm:text-[180px] md:text-[220px] text-[#F26CA7] font-logo leading-none block transform translate-y-6">
+        {/* Soft Pink "aura" Watermark Text in Bottom Right Corner */}
+        <div className="absolute right-[-20px] bottom-[-20px] pointer-events-none select-none z-0 opacity-25">
+          <span className="text-[140px] sm:text-[180px] md:text-[220px] text-[#FFB6D9] font-logo leading-none block transform translate-y-6">
             aura
           </span>
         </div>
