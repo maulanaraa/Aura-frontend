@@ -25,6 +25,15 @@ import {
   Check,
   Wand2,
   Flame,
+  Pipette,
+  ScanFace,
+  Coins,
+  LineChart,
+  Code2,
+  Flower2,
+  Heart,
+  Star,
+  Smile,
   Palette,
   Microscope,
   BarChart3,
@@ -129,7 +138,7 @@ const DEMO_SKIN_PROFILES = [
   {
     id: 'medium-warm',
     name: 'Medium Peach',
-    label: '✨ Medium Warm',
+    label: 'Medium Warm',
     swatch: '#E49F7D',
     image: '/image/Radiant Portrait.png',
     shade: '22N Light Ivory (Warm Peach)',
@@ -145,7 +154,7 @@ const DEMO_SKIN_PROFILES = [
   {
     id: 'fair-cool',
     name: 'Fair Rosy',
-    label: '🌸 Fair Cool',
+    label: 'Fair Cool',
     swatch: '#F6D3C8',
     image: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=800',
     shade: 'N10 Silk (Porcelain Rosy)',
@@ -161,7 +170,7 @@ const DEMO_SKIN_PROFILES = [
   {
     id: 'deep-rich',
     name: 'Deep Espresso',
-    label: '🍯 Deep Rich',
+    label: 'Deep Rich',
     swatch: '#5A3525',
     image: 'https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&q=80&w=800',
     shade: 'W04 Coco (Warm Honey)',
@@ -224,6 +233,111 @@ const FEATURED_TESTIMONIALS = [
   }
 ];
 
+/* 2D MULTICOLOR VECTOR ICONS FOR ABOUT FLOATING BADGES */
+const Icon2DBeautiful: React.FC = () => (
+  <svg viewBox="0 0 24 24" className="w-5 h-5 shrink-0 drop-shadow-[0_2px_4px_rgba(244,63,94,0.25)]" fill="none">
+    <defs>
+      <linearGradient id="petalGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stopColor="#FFA4C5" />
+        <stop offset="100%" stopColor="#F43F5E" />
+      </linearGradient>
+      <linearGradient id="centerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stopColor="#FDE047" />
+        <stop offset="100%" stopColor="#F59E0B" />
+      </linearGradient>
+    </defs>
+    <circle cx="12" cy="7" r="3.4" fill="url(#petalGrad)" />
+    <circle cx="16.5" cy="10.2" r="3.4" fill="url(#petalGrad)" />
+    <circle cx="15" cy="15.8" r="3.4" fill="url(#petalGrad)" />
+    <circle cx="9" cy="15.8" r="3.4" fill="url(#petalGrad)" />
+    <circle cx="7.5" cy="10.2" r="3.4" fill="url(#petalGrad)" />
+    <circle cx="12" cy="12" r="3" fill="url(#centerGrad)" />
+    <circle cx="12" cy="12" r="1.3" fill="#FFFBEB" />
+  </svg>
+);
+
+const Icon2DHealthy: React.FC = () => (
+  <svg viewBox="0 0 24 24" className="w-5 h-5 shrink-0 drop-shadow-[0_2px_4px_rgba(225,29,72,0.25)]" fill="none">
+    <defs>
+      <linearGradient id="heartGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stopColor="#FF6492" />
+        <stop offset="100%" stopColor="#E11D48" />
+      </linearGradient>
+      <linearGradient id="leafGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stopColor="#4ADE80" />
+        <stop offset="100%" stopColor="#16A34A" />
+      </linearGradient>
+    </defs>
+    <path
+      d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"
+      fill="url(#heartGrad)"
+    />
+    <path d="M5.5 8C5.5 6.5 6.8 5.2 8.2 5" stroke="#FFFFFF" strokeWidth="1.6" strokeLinecap="round" opacity="0.75" />
+    <path d="M16 2.5C18 3 19.5 5 19 7C17 6.5 15.5 4.5 16 2.5Z" fill="url(#leafGrad)" />
+  </svg>
+);
+
+const Icon2DConfident: React.FC = () => (
+  <svg viewBox="0 0 24 24" className="w-5 h-5 shrink-0 drop-shadow-[0_2px_4px_rgba(245,158,11,0.25)]" fill="none">
+    <defs>
+      <linearGradient id="starGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stopColor="#FDE047" />
+        <stop offset="100%" stopColor="#F59E0B" />
+      </linearGradient>
+    </defs>
+    <path
+      d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+      fill="url(#starGrad)"
+    />
+    <path
+      d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77V2z"
+      fill="#D97706"
+      opacity="0.25"
+    />
+    <circle cx="12" cy="11.5" r="2.2" fill="#FFFFFF" opacity="0.9" />
+  </svg>
+);
+
+const Icon2DGlowing: React.FC = () => (
+  <svg viewBox="0 0 24 24" className="w-5 h-5 shrink-0 drop-shadow-[0_2px_4px_rgba(168,85,247,0.25)]" fill="none">
+    <defs>
+      <linearGradient id="glowGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stopColor="#C084FC" />
+        <stop offset="100%" stopColor="#7E22CE" />
+      </linearGradient>
+      <linearGradient id="glowGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stopColor="#F472B6" />
+        <stop offset="100%" stopColor="#DB2777" />
+      </linearGradient>
+      <linearGradient id="glowGrad3" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stopColor="#67E8F9" />
+        <stop offset="100%" stopColor="#06B6D4" />
+      </linearGradient>
+    </defs>
+    <path d="M12 2C12 7.5 16.5 12 22 12C16.5 12 12 16.5 12 22C12 16.5 7.5 12 2 12C7.5 12 12 7.5 12 2Z" fill="url(#glowGrad1)" />
+    <path d="M19 3C19 5 20.5 6.5 22.5 6.5C20.5 6.5 19 8 19 10C19 8 17.5 6.5 15.5 6.5C17.5 6.5 19 5 19 3Z" fill="url(#glowGrad2)" />
+    <circle cx="5.5" cy="18.5" r="1.8" fill="url(#glowGrad3)" />
+    <circle cx="12" cy="12" r="1.8" fill="#FFFFFF" />
+  </svg>
+);
+
+const Icon2DHappy: React.FC = () => (
+  <svg viewBox="0 0 24 24" className="w-5 h-5 shrink-0 drop-shadow-[0_2px_4px_rgba(234,179,8,0.25)]" fill="none">
+    <defs>
+      <linearGradient id="faceGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stopColor="#FDE047" />
+        <stop offset="100%" stopColor="#EAB308" />
+      </linearGradient>
+    </defs>
+    <circle cx="12" cy="12" r="10" fill="url(#faceGrad)" />
+    <circle cx="8.5" cy="10" r="1.3" fill="#713F12" />
+    <circle cx="15.5" cy="10" r="1.3" fill="#713F12" />
+    <circle cx="7" cy="13" r="1.6" fill="#F43F5E" opacity="0.65" />
+    <circle cx="17" cy="13" r="1.6" fill="#F43F5E" opacity="0.65" />
+    <path d="M8 14.2C9 16.6 15 16.6 16 14.2" stroke="#713F12" strokeWidth="1.8" strokeLinecap="round" />
+  </svg>
+);
+
 export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
   const [isInitialLoading, setIsInitialLoading] = useState(true);
 
@@ -241,8 +355,8 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
   const [testimonialIdx, setTestimonialIdx] = useState<number>(0);
 
   const { scrollY } = useScroll();
-  const leftParallax = useTransform(scrollY, [0, 600], [0, -45]);
-  const rightParallax = useTransform(scrollY, [0, 600], [0, 35]);
+  const heroBgY = useTransform(scrollY, [0, 900], [0, 160]);
+  const heroBgScale = useTransform(scrollY, [0, 900], [1.05, 1.15]);
 
   const aboutContainerRef = React.useRef<HTMLElement>(null);
   const { scrollYProgress: aboutScrollY } = useScroll({
@@ -289,16 +403,17 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
       {/* HIGH-END LUXURY HERO SECTION */}
       <section className="relative pt-24 pb-0 lg:pt-32 overflow-hidden border-b border-pink-100/40 bg-[#FFF8FC]">
 
-        {/* Soft Dreamy Pastel Cloud Background Image */}
-        <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
-          <img
+        {/* Soft Dreamy Pastel Cloud Background Image with Scroll Parallax */}
+        <div className="absolute -top-20 -bottom-20 inset-x-0 z-0 pointer-events-none overflow-hidden">
+          <motion.img
+            style={{ y: heroBgY, scale: heroBgScale }}
             src={heroBgImage}
             alt="Bright dreamy pastel cloud background"
-            className="w-full h-full object-cover object-center opacity-100 scale-105"
+            className="w-full h-full object-cover object-center opacity-100 will-change-transform"
             referrerPolicy="no-referrer"
           />
-          {/* Light white & pastel overlay for maximum brightness */}
-          <div className="absolute inset-0 bg-gradient-to-b from-white/45 via-white/30 to-[#FFF8FC]" />
+          {/* Softer, more transparent overlay with 100% solid blend at the bottom */}
+          <div className="absolute inset-0 bg-gradient-to-b from-white/20 via-white/10 to-[#FFF8FC]" />
         </div>
 
 
@@ -314,7 +429,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
               initial={{ opacity: 0, y: -12 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6 }}
-              className="inline-flex items-center gap-2 px-4.5 py-1.5 rounded-full bg-gradient-to-r from-white/75 via-white/55 to-white/40 backdrop-blur-2xl text-xs font-bold text-zinc-900 shadow-[0_12px_30px_rgba(255,115,182,0.15)] tracking-wide select-none"
+              className="inline-flex items-center gap-2 px-4.5 py-1.5 rounded-full bg-white/60 backdrop-blur-2xl border border-white/80 text-xs font-bold text-zinc-900 shadow-[0_12px_30px_rgba(255,115,182,0.15),inset_0_1.5px_1px_rgba(255,255,255,0.95)] tracking-wide select-none hover:bg-white/75 transition-colors"
             >
               <Sparkles className="w-3.5 h-3.5 text-[#FF73B6]" />
               <span>AI-Powered Beauty Recommendation</span>
@@ -400,99 +515,9 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
           </div>
 
           {/* MAIN VISUAL STAGE - FLOATING IPHONE PRO + GLASS FLOATING CARDS */}
-          <div className="mt-14 sm:mt-18 lg:mt-20 relative max-w-[1180px] mx-auto">
+          <div className="mt-4 sm:mt-6 lg:mt-6 relative max-w-[1180px] mx-auto">
 
             <div className="relative flex items-center justify-center">
-
-              {/* LEFT FLOATING GLASS CARDS WITH PARALLAX & AMBIENT FLOAT */}
-              <motion.div
-                style={{ y: leftParallax }}
-                className="hidden lg:flex flex-col gap-5 absolute left-0 lg:-left-2 xl:left-4 top-4 z-30"
-              >
-                {/* LEFT CARD: Skin Analysis */}
-                <motion.div
-                  initial={{ opacity: 0, x: -40, y: 20 }}
-                  animate={{ opacity: 1, x: 0, y: [0, -8, 0] }}
-                  transition={{
-                    opacity: { delay: 0.5, duration: 0.8 },
-                    x: { delay: 0.5, duration: 0.8 },
-                    y: { duration: 4, repeat: Infinity, ease: 'easeInOut' }
-                  }}
-                  className="bg-gradient-to-br from-white/75 via-white/55 to-white/40 backdrop-blur-2xl rounded-[24px] p-4.5 shadow-[0_20px_45px_rgba(199,134,255,0.14),0_4px_16px_rgba(0,0,0,0.03)] max-w-[220px] space-y-3"
-                >
-                  <div className="flex items-center gap-2.5 pb-2">
-                    <div className="w-7 h-7 rounded-xl bg-[#FF73B6]/15 backdrop-blur-sm text-[#FF73B6] flex items-center justify-center shrink-0">
-                      <Target className="w-4 h-4" />
-                    </div>
-                    <span className="text-xs font-bold text-[#111111]">Skin Analysis</span>
-                  </div>
-
-                  <div className="space-y-2 text-xs font-medium text-[#6B7280]">
-                    <div className="flex items-center gap-2">
-                      <div className="w-4 h-4 rounded-full bg-emerald-500/15 text-emerald-600 flex items-center justify-center shrink-0">
-                        <Check className="w-2.5 h-2.5 stroke-[3]" />
-                      </div>
-                      <span className="text-zinc-800 font-semibold">Warm Undertone</span>
-                    </div>
-                    <div className="flex items-center gap-2">
-                      <div className="w-4 h-4 rounded-full bg-emerald-500/15 text-emerald-600 flex items-center justify-center shrink-0">
-                        <Check className="w-2.5 h-2.5 stroke-[3]" />
-                      </div>
-                      <span className="text-zinc-800 font-semibold">Combination Skin</span>
-                    </div>
-                    <div className="flex items-center gap-2">
-                      <div className="w-4 h-4 rounded-full bg-emerald-500/15 text-emerald-600 flex items-center justify-center shrink-0">
-                        <Check className="w-2.5 h-2.5 stroke-[3]" />
-                      </div>
-                      <span className="text-zinc-800 font-semibold">Medium Tone</span>
-                    </div>
-                  </div>
-
-                  <div className="pt-2 flex items-center justify-between">
-                    <span className="text-[11px] text-zinc-600 font-medium">Confidence</span>
-                    <span className="text-base font-black bg-gradient-to-r from-[#FF73B6] to-[#C786FF] bg-clip-text text-transparent">96%</span>
-                  </div>
-                </motion.div>
-
-                {/* BOTTOM LEFT CARD: 98% AI Accuracy */}
-                <motion.div
-                  initial={{ opacity: 0, x: -40, y: 20 }}
-                  animate={{ opacity: 1, x: 0, y: [0, -6, 0] }}
-                  transition={{
-                    opacity: { delay: 0.7, duration: 0.8 },
-                    x: { delay: 0.7, duration: 0.8 },
-                    y: { duration: 4.5, repeat: Infinity, ease: 'easeInOut', delay: 0.4 }
-                  }}
-                  className="bg-gradient-to-br from-white/75 via-white/55 to-white/40 backdrop-blur-2xl rounded-[24px] p-4 shadow-[0_20px_45px_rgba(199,134,255,0.14),0_4px_16px_rgba(0,0,0,0.03)] max-w-[200px] flex items-center gap-3.5"
-                >
-                  <div className="w-10 h-10 rounded-2xl bg-[#C786FF]/15 backdrop-blur-sm text-[#C786FF] flex items-center justify-center shrink-0">
-                    <Sparkles className="w-5 h-5" />
-                  </div>
-                  <div>
-                    <p className="text-xl font-black text-[#111111] leading-none">98%</p>
-                    <p className="text-[11px] font-bold text-[#FF73B6] pt-0.5">AI Accuracy</p>
-                    <p className="text-[9px] text-zinc-600 font-medium">Precision Match</p>
-                  </div>
-                </motion.div>
-
-                {/* AI READY BADGE (PLACED BELOW 98% AI ACCURACY CARD) */}
-                <motion.div
-                  initial={{ opacity: 0, x: -30 }}
-                  animate={{ opacity: 1, x: 0, y: [0, -5, 0] }}
-                  transition={{
-                    opacity: { delay: 0.8, duration: 0.8 },
-                    x: { delay: 0.8, duration: 0.8 },
-                    y: { duration: 3.8, repeat: Infinity, ease: 'easeInOut', delay: 0.8 }
-                  }}
-                  className="self-start ml-1"
-                >
-                  <div className="px-4 py-2 rounded-2xl bg-gradient-to-r from-white/75 via-white/55 to-white/40 backdrop-blur-2xl shadow-[0_12px_30px_rgba(199,134,255,0.15)] text-xs font-bold text-[#C786FF] flex items-center gap-2">
-                    <Sparkles className="w-3.5 h-3.5 text-[#C786FF]" />
-                    <span>AI Ready</span>
-                  </div>
-                </motion.div>
-
-              </motion.div>
 
               {/* CENTER IPHONE SCAN IMAGE */}
               <motion.div
@@ -504,97 +529,8 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
                 <img
                   src={iphoneScanImg}
                   alt="iPhone AI Skin Scan Preview"
-                  className="w-[480px] sm:w-[540px] lg:w-[600px] xl:w-[640px] max-w-full h-auto object-contain drop-shadow-2xl mx-auto block -mb-1"
+                  className="w-[460px] max-w-full h-auto object-contain drop-shadow-2xl mx-auto block -mb-1"
                 />
-              </motion.div>
-
-              {/* RIGHT FLOATING GLASS CARDS WITH PARALLAX & AMBIENT FLOAT */}
-              <motion.div
-                style={{ y: rightParallax }}
-                className="hidden lg:flex flex-col gap-6 absolute right-0 lg:-right-2 xl:right-4 top-6 z-30"
-              >
-                {/* TOP RIGHT FLOATING BADGE: BEST MATCH */}
-                <motion.div
-                  initial={{ opacity: 0, x: 30 }}
-                  animate={{ opacity: 1, x: 0, y: [0, -6, 0] }}
-                  transition={{
-                    opacity: { delay: 0.8, duration: 0.8 },
-                    x: { delay: 0.8, duration: 0.8 },
-                    y: { duration: 3.6, repeat: Infinity, ease: 'easeInOut' }
-                  }}
-                  className="self-end mr-2"
-                >
-                  <div className="px-4 py-1.5 rounded-full bg-gradient-to-r from-white/75 via-white/55 to-white/40 backdrop-blur-2xl shadow-[0_12px_30px_rgba(255,115,182,0.15)] text-xs font-bold text-[#FF73B6] flex items-center gap-1.5">
-                    <Sparkles className="w-3.5 h-3.5 text-[#FF73B6]" />
-                    <span>Best Match</span>
-                  </div>
-                </motion.div>
-
-                {/* RIGHT CARD: Recommended Product */}
-                <motion.div
-                  initial={{ opacity: 0, x: 40, y: 20 }}
-                  animate={{ opacity: 1, x: 0, y: [0, -8, 0] }}
-                  transition={{
-                    opacity: { delay: 0.6, duration: 0.8 },
-                    x: { delay: 0.6, duration: 0.8 },
-                    y: { duration: 4.2, repeat: Infinity, ease: 'easeInOut', delay: 0.3 }
-                  }}
-                  className="bg-gradient-to-br from-white/75 via-white/55 to-white/40 backdrop-blur-2xl rounded-[24px] p-4.5 shadow-[0_20px_45px_rgba(199,134,255,0.14),0_4px_16px_rgba(0,0,0,0.03)] max-w-[230px] space-y-3"
-                >
-                  <div className="flex items-center gap-2 pb-1">
-                    <Wand2 className="w-4 h-4 text-[#FF73B6]" />
-                    <span className="text-xs font-bold text-[#111111]">Recommended Product</span>
-                  </div>
-
-                  <div className="flex items-center gap-3">
-                    <img
-                      src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&q=80&w=200"
-                      alt="Maybelline Fit Me Foundation"
-                      className="w-12 h-14 object-cover rounded-xl shrink-0 bg-zinc-50 shadow-xs"
-                    />
-                    <div className="space-y-0.5">
-                      <p className="text-xs font-bold text-[#111111] leading-tight">Maybelline Fit Me Foundation</p>
-                      <span className="inline-block px-2 py-0.5 rounded-md bg-[#FF73B6]/15 backdrop-blur-xs text-[#FF73B6] text-[10px] font-bold">
-                        97% Match
-                      </span>
-                    </div>
-                  </div>
-
-                  <button
-                    onClick={() => onNavigate('public-recommendation')}
-                    className="w-full text-center text-xs font-bold text-[#FF73B6] hover:text-pink-600 hover:underline flex items-center justify-center gap-1 pt-0.5 cursor-pointer transition-colors"
-                  >
-                    <span>View Product</span>
-                    <span>→</span>
-                  </button>
-                </motion.div>
-
-                {/* BOTTOM RIGHT CARD: Recommended by Sarah Beauty */}
-                <motion.div
-                  initial={{ opacity: 0, x: 40, y: 20 }}
-                  animate={{ opacity: 1, x: 0, y: [0, -7, 0] }}
-                  transition={{
-                    opacity: { delay: 0.7, duration: 0.8 },
-                    x: { delay: 0.7, duration: 0.8 },
-                    y: { duration: 4.8, repeat: Infinity, ease: 'easeInOut', delay: 0.6 }
-                  }}
-                  className="bg-gradient-to-br from-white/75 via-white/55 to-white/40 backdrop-blur-2xl rounded-[24px] p-4 shadow-[0_20px_45px_rgba(199,134,255,0.14),0_4px_16px_rgba(0,0,0,0.03)] max-w-[220px] flex items-center gap-3"
-                >
-                  <img
-                    src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=120"
-                    alt="Sarah Beauty"
-                    className="w-10 h-10 rounded-full object-cover shrink-0 shadow-xs"
-                  />
-                  <div>
-                    <p className="text-[10px] text-zinc-600 font-medium leading-none">Recommended by</p>
-                    <div className="flex items-center gap-1 pt-0.5">
-                      <p className="text-xs font-bold text-[#111111]">Sarah Beauty</p>
-                      <div className="w-3.5 h-3.5 rounded-full bg-blue-500 text-white flex items-center justify-center text-[8px] font-bold">✓</div>
-                    </div>
-                    <p className="text-[10px] text-zinc-600 pt-0.5"><strong className="text-emerald-600 font-semibold">Verified Creator</strong> · 2,431 Purchases</p>
-                  </div>
-                </motion.div>
-
               </motion.div>
 
             </div>
@@ -616,52 +552,57 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
             <div className="relative max-w-7xl mx-auto w-full h-full">
               
               <motion.div 
-                animate={{ y: [0, -20, 0] }} 
-                transition={{ duration: 4, repeat: Infinity, ease: "easeInOut", delay: 0 }}
+                animate={{ y: [0, -18, 0] }} 
+                transition={{ duration: 4.5, repeat: Infinity, ease: "easeInOut", delay: 0 }}
                 className="absolute top-[25%] left-[8%]"
               >
-                <div className="px-5 py-2.5 rounded-full bg-white/90 backdrop-blur-sm border border-zinc-100 shadow-[0_8px_30px_rgb(0,0,0,0.04)] flex items-center gap-2 text-base font-bold text-zinc-700">
-                  <span className="text-[#C786FF] drop-shadow-sm">🌸</span> Beautiful
+                <div className="px-4 py-2 rounded-full bg-white/75 backdrop-blur-xl border border-white/90 shadow-[0_12px_28px_rgba(242,108,167,0.12),inset_0_1.5px_1px_rgba(255,255,255,0.95)] flex items-center gap-2.5 text-sm font-bold text-zinc-800 transition-transform hover:scale-105">
+                  <Icon2DBeautiful />
+                  <span>Beautiful</span>
                 </div>
               </motion.div>
 
               <motion.div 
-                animate={{ y: [0, -15, 0] }} 
+                animate={{ y: [0, -14, 0] }} 
                 transition={{ duration: 5, repeat: Infinity, ease: "easeInOut", delay: 1 }}
                 className="absolute top-[20%] right-[8%]"
               >
-                <div className="px-5 py-2.5 rounded-full bg-white/90 backdrop-blur-sm border border-zinc-100 shadow-[0_8px_30px_rgb(0,0,0,0.04)] flex items-center gap-2 text-base font-bold text-zinc-700">
-                  <span className="text-[#FF73B6] drop-shadow-sm">💖</span> Healthy
-                </div>
-              </motion.div>
-
-              <motion.div 
-                animate={{ y: [0, -25, 0] }} 
-                transition={{ duration: 4.5, repeat: Infinity, ease: "easeInOut", delay: 0.5 }}
-                className="absolute top-[55%] left-[4%]"
-              >
-                <div className="px-5 py-2.5 rounded-full bg-white/90 backdrop-blur-sm border border-zinc-100 shadow-[0_8px_30px_rgb(0,0,0,0.04)] flex items-center gap-2 text-base font-bold text-zinc-700">
-                  <span className="text-emerald-500 drop-shadow-sm">⭐</span> Confident
-                </div>
-              </motion.div>
-
-              <motion.div 
-                animate={{ y: [0, -18, 0] }} 
-                transition={{ duration: 5.5, repeat: Infinity, ease: "easeInOut", delay: 1.5 }}
-                className="absolute bottom-[20%] left-[12%]"
-              >
-                <div className="px-5 py-2.5 rounded-full bg-white/90 backdrop-blur-sm border border-zinc-100 shadow-[0_8px_30px_rgb(0,0,0,0.04)] flex items-center gap-2 text-base font-bold text-zinc-700">
-                  <span className="text-blue-400 drop-shadow-sm">✨</span> Glowing
+                <div className="px-4 py-2 rounded-full bg-white/75 backdrop-blur-xl border border-white/90 shadow-[0_12px_28px_rgba(242,108,167,0.12),inset_0_1.5px_1px_rgba(255,255,255,0.95)] flex items-center gap-2.5 text-sm font-bold text-zinc-800 transition-transform hover:scale-105">
+                  <Icon2DHealthy />
+                  <span>Healthy</span>
                 </div>
               </motion.div>
 
               <motion.div 
                 animate={{ y: [0, -22, 0] }} 
+                transition={{ duration: 4.8, repeat: Infinity, ease: "easeInOut", delay: 0.5 }}
+                className="absolute top-[55%] left-[4%]"
+              >
+                <div className="px-4 py-2 rounded-full bg-white/75 backdrop-blur-xl border border-white/90 shadow-[0_12px_28px_rgba(242,108,167,0.12),inset_0_1.5px_1px_rgba(255,255,255,0.95)] flex items-center gap-2.5 text-sm font-bold text-zinc-800 transition-transform hover:scale-105">
+                  <Icon2DConfident />
+                  <span>Confident</span>
+                </div>
+              </motion.div>
+
+              <motion.div 
+                animate={{ y: [0, -16, 0] }} 
+                transition={{ duration: 5.2, repeat: Infinity, ease: "easeInOut", delay: 1.5 }}
+                className="absolute bottom-[20%] left-[12%]"
+              >
+                <div className="px-4 py-2 rounded-full bg-white/75 backdrop-blur-xl border border-white/90 shadow-[0_12px_28px_rgba(242,108,167,0.12),inset_0_1.5px_1px_rgba(255,255,255,0.95)] flex items-center gap-2.5 text-sm font-bold text-zinc-800 transition-transform hover:scale-105">
+                  <Icon2DGlowing />
+                  <span>Glowing</span>
+                </div>
+              </motion.div>
+
+              <motion.div 
+                animate={{ y: [0, -20, 0] }} 
                 transition={{ duration: 4.2, repeat: Infinity, ease: "easeInOut", delay: 0.8 }}
                 className="absolute bottom-[25%] right-[10%]"
               >
-                <div className="px-5 py-2.5 rounded-full bg-white/90 backdrop-blur-sm border border-zinc-100 shadow-[0_8px_30px_rgb(0,0,0,0.04)] flex items-center gap-2 text-base font-bold text-zinc-700">
-                  <span className="text-amber-500 drop-shadow-sm">😊</span> Happy
+                <div className="px-4 py-2 rounded-full bg-white/75 backdrop-blur-xl border border-white/90 shadow-[0_12px_28px_rgba(242,108,167,0.12),inset_0_1.5px_1px_rgba(255,255,255,0.95)] flex items-center gap-2.5 text-sm font-bold text-zinc-800 transition-transform hover:scale-105">
+                  <Icon2DHappy />
+                  <span>Happy</span>
                 </div>
               </motion.div>
 
@@ -722,10 +663,11 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
                       <button
                         key={profile.id}
                         onClick={() => triggerScan(profile.id)}
-                        className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 cursor-pointer ${activeProfileId === profile.id
-                            ? 'bg-[#F26CA7] text-white'
-                            : 'bg-white text-zinc-700 hover:bg-zinc-50'
-                          }`}
+                        className={`px-3.5 py-1.5 rounded-xl text-xs font-semibold transition-all flex items-center gap-1.5 cursor-pointer select-none ${
+                          activeProfileId === profile.id
+                            ? 'bg-[#111111] text-white shadow-xs'
+                            : 'bg-white text-zinc-600 border border-zinc-200/80 hover:bg-zinc-50 hover:text-zinc-900 shadow-2xs'
+                        }`}
                       >
                         <span>{profile.label}</span>
                       </button>
@@ -828,7 +770,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
                         </div>
                         <span 
                           onClick={() => onNavigate('public-recommendation')}
-                          className="px-3 py-1.5 text-xs font-bold bg-[#F26CA7] text-white rounded-xl shrink-0 flex items-center gap-1 hover:bg-[#e05593] transition-colors cursor-pointer"
+                          className="px-3.5 py-1.5 text-xs font-semibold bg-[#111111] text-white rounded-xl shrink-0 flex items-center gap-1 hover:bg-black transition-colors cursor-pointer shadow-xs"
                         >
                           Buy {activeProfile.price} →
                         </span>
@@ -962,7 +904,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
                   step: '04',
                   title: 'Convert & Earn',
                   desc: 'Followers get instant AI shade matches and buy directly through your active affiliate links.',
-                  icon: <Sparkles className="w-6 h-6 text-[#F26CA7]" />,
+                  icon: <Sparkles className="w-6 h-6 text-zinc-900" />,
                 },
               ].map((item, index) => (
                 <motion.div
@@ -1032,8 +974,9 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
                 transition={{ duration: 0.5, delay: 0.1 }}
                 className="bg-white border border-zinc-200/70 rounded-3xl p-5 sm:p-6 shadow-xs hover:shadow-md transition-all flex items-start gap-4"
               >
-                <div className="w-12 h-12 rounded-2xl bg-pink-100/70 text-[#F26CA7] flex items-center justify-center shrink-0">
-                  <Palette className="w-6 h-6" />
+                <div className="relative w-12 h-12 rounded-2xl bg-gradient-to-b from-white via-[#FFF2F8] to-[#FEE1EF] border border-white/90 shadow-[0_6px_16px_rgba(242,108,167,0.18),inset_0_1.5px_1px_rgba(255,255,255,1)] flex items-center justify-center shrink-0 overflow-hidden">
+                  <div className="absolute inset-x-0 top-0 h-[45%] bg-gradient-to-b from-white/70 via-white/20 to-transparent pointer-events-none" />
+                  <Pipette className="w-6 h-6 text-[#F26CA7] relative z-10 drop-shadow-[0_2px_4px_rgba(242,108,167,0.3)]" strokeWidth={2.2} fill="currentColor" fillOpacity={0.25} />
                 </div>
                 <div>
                   <h3 className="text-base font-bold text-zinc-900 mb-1">Shade Matching</h3>
@@ -1051,8 +994,9 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
                 transition={{ duration: 0.5, delay: 0.2 }}
                 className="bg-white border border-zinc-200/70 rounded-3xl p-5 sm:p-6 shadow-xs hover:shadow-md transition-all flex items-start gap-4"
               >
-                <div className="w-12 h-12 rounded-2xl bg-indigo-100/70 text-indigo-500 flex items-center justify-center shrink-0">
-                  <Microscope className="w-6 h-6" />
+                <div className="relative w-12 h-12 rounded-2xl bg-gradient-to-b from-white via-[#FFF2F8] to-[#FEE1EF] border border-white/90 shadow-[0_6px_16px_rgba(242,108,167,0.18),inset_0_1.5px_1px_rgba(255,255,255,1)] flex items-center justify-center shrink-0 overflow-hidden">
+                  <div className="absolute inset-x-0 top-0 h-[45%] bg-gradient-to-b from-white/70 via-white/20 to-transparent pointer-events-none" />
+                  <ScanFace className="w-6 h-6 text-[#F26CA7] relative z-10 drop-shadow-[0_2px_4px_rgba(242,108,167,0.3)]" strokeWidth={2.2} fill="currentColor" fillOpacity={0.25} />
                 </div>
                 <div>
                   <h3 className="text-base font-bold text-zinc-900 mb-1">Skin Diagnostics</h3>
@@ -1070,8 +1014,9 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
                 transition={{ duration: 0.5, delay: 0.3 }}
                 className="bg-white border border-zinc-200/70 rounded-3xl p-5 sm:p-6 shadow-xs hover:shadow-md transition-all flex items-start gap-4"
               >
-                <div className="w-12 h-12 rounded-2xl bg-amber-100/70 text-amber-500 flex items-center justify-center shrink-0">
-                  <Sparkles className="w-6 h-6" />
+                <div className="relative w-12 h-12 rounded-2xl bg-gradient-to-b from-white via-[#FFF2F8] to-[#FEE1EF] border border-white/90 shadow-[0_6px_16px_rgba(242,108,167,0.18),inset_0_1.5px_1px_rgba(255,255,255,1)] flex items-center justify-center shrink-0 overflow-hidden">
+                  <div className="absolute inset-x-0 top-0 h-[45%] bg-gradient-to-b from-white/70 via-white/20 to-transparent pointer-events-none" />
+                  <Coins className="w-6 h-6 text-[#F26CA7] relative z-10 drop-shadow-[0_2px_4px_rgba(242,108,167,0.3)]" strokeWidth={2.2} fill="currentColor" fillOpacity={0.25} />
                 </div>
                 <div>
                   <h3 className="text-base font-bold text-zinc-900 mb-1">Affiliate Revenue</h3>
@@ -1105,8 +1050,9 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
                 transition={{ duration: 0.5, delay: 0.1 }}
                 className="bg-white border border-zinc-200/70 rounded-3xl p-5 sm:p-6 shadow-xs hover:shadow-md transition-all flex items-start gap-4"
               >
-                <div className="w-12 h-12 rounded-2xl bg-emerald-100/70 text-emerald-500 flex items-center justify-center shrink-0">
-                  <BarChart3 className="w-6 h-6" />
+                <div className="relative w-12 h-12 rounded-2xl bg-gradient-to-b from-white via-[#FFF2F8] to-[#FEE1EF] border border-white/90 shadow-[0_6px_16px_rgba(242,108,167,0.18),inset_0_1.5px_1px_rgba(255,255,255,1)] flex items-center justify-center shrink-0 overflow-hidden">
+                  <div className="absolute inset-x-0 top-0 h-[45%] bg-gradient-to-b from-white/70 via-white/20 to-transparent pointer-events-none" />
+                  <LineChart className="w-6 h-6 text-[#F26CA7] relative z-10 drop-shadow-[0_2px_4px_rgba(242,108,167,0.3)]" strokeWidth={2.2} fill="currentColor" fillOpacity={0.25} />
                 </div>
                 <div>
                   <h3 className="text-base font-bold text-zinc-900 mb-1">Creator Analytics</h3>
@@ -1124,8 +1070,9 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
                 transition={{ duration: 0.5, delay: 0.2 }}
                 className="bg-white border border-zinc-200/70 rounded-3xl p-5 sm:p-6 shadow-xs hover:shadow-md transition-all flex items-start gap-4"
               >
-                <div className="w-12 h-12 rounded-2xl bg-sky-100/70 text-sky-500 flex items-center justify-center shrink-0">
-                  <Globe className="w-6 h-6" />
+                <div className="relative w-12 h-12 rounded-2xl bg-gradient-to-b from-white via-[#FFF2F8] to-[#FEE1EF] border border-white/90 shadow-[0_6px_16px_rgba(242,108,167,0.18),inset_0_1.5px_1px_rgba(255,255,255,1)] flex items-center justify-center shrink-0 overflow-hidden">
+                  <div className="absolute inset-x-0 top-0 h-[45%] bg-gradient-to-b from-white/70 via-white/20 to-transparent pointer-events-none" />
+                  <Code2 className="w-6 h-6 text-[#F26CA7] relative z-10 drop-shadow-[0_2px_4px_rgba(242,108,167,0.3)]" strokeWidth={2.2} fill="currentColor" fillOpacity={0.25} />
                 </div>
                 <div>
                   <h3 className="text-base font-bold text-zinc-900 mb-1">Embed Anywhere</h3>
@@ -1143,8 +1090,9 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
                 transition={{ duration: 0.5, delay: 0.3 }}
                 className="bg-white border border-zinc-200/70 rounded-3xl p-5 sm:p-6 shadow-xs hover:shadow-md transition-all flex items-start gap-4"
               >
-                <div className="w-12 h-12 rounded-2xl bg-amber-100/70 text-amber-600 flex items-center justify-center shrink-0">
-                  <Lock className="w-6 h-6" />
+                <div className="relative w-12 h-12 rounded-2xl bg-gradient-to-b from-white via-[#FFF2F8] to-[#FEE1EF] border border-white/90 shadow-[0_6px_16px_rgba(242,108,167,0.18),inset_0_1.5px_1px_rgba(255,255,255,1)] flex items-center justify-center shrink-0 overflow-hidden">
+                  <div className="absolute inset-x-0 top-0 h-[45%] bg-gradient-to-b from-white/70 via-white/20 to-transparent pointer-events-none" />
+                  <ShieldCheck className="w-6 h-6 text-[#F26CA7] relative z-10 drop-shadow-[0_2px_4px_rgba(242,108,167,0.3)]" strokeWidth={2.2} fill="currentColor" fillOpacity={0.25} />
                 </div>
                 <div>
                   <h3 className="text-base font-bold text-zinc-900 mb-1">Privacy First</h3>
@@ -1480,7 +1428,8 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
         </div>
       </section>
 
-      {/* CTA BANNER */}
+      {/* CTA BANNER (Hidden for now) */}
+      {false && (
       <section className="relative pt-12 sm:pt-16 lg:pt-20 pb-0 border-t border-pink-100/40 bg-[#FFF8FC] overflow-visible">
         {/* Soft Dreamy Pastel Cloud Background Image */}
         <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
@@ -1531,6 +1480,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
           </div>
         </div>
       </section>
+      )}
 
       {/* FOOTER - DARK WITH SOFT PINK GRADIENT GLOW */}
       <footer className="relative z-30 bg-[#050507] text-zinc-400 pt-16 sm:pt-20 pb-10 overflow-hidden">

@@ -693,7 +693,7 @@ export const PublicAIExperience: React.FC<PublicAIExperienceProps> = ({
 
   return (
     <div
-      className={`${currentStep === 'camera-guide' || currentStep === 'camera' || currentStep === 'scanning' || currentStep === 'select-area' || currentStep === 'enter-name' || currentStep === 'result' ? 'h-dvh overflow-hidden p-0 bg-cover bg-center bg-no-repeat' : currentStep === 'gateway' ? 'min-h-screen lg:h-screen overflow-hidden p-0 bg-cover bg-center' : 'min-h-screen bg-[#FAFAFA] pb-16 pt-6 px-4 sm:px-6 lg:px-8 overflow-x-hidden'} text-[#0F0F11] relative selection:bg-[#FF73B6] selection:text-white`}
+      className={`${currentStep === 'camera-guide' || currentStep === 'camera' || currentStep === 'scanning' || currentStep === 'select-area' || currentStep === 'enter-name' || currentStep === 'result' ? 'h-dvh overflow-hidden p-0 bg-cover bg-center bg-no-repeat' : currentStep === 'gateway' ? 'h-screen h-[100dvh] overflow-hidden p-0 bg-cover bg-center' : 'min-h-screen bg-[#FAFAFA] pb-16 pt-6 px-4 sm:px-6 lg:px-8 overflow-x-hidden'} text-[#0F0F11] relative selection:bg-[#FF73B6] selection:text-white`}
       style={{
         backgroundImage: (currentStep === 'camera-guide' || currentStep === 'camera' || currentStep === 'scanning' || currentStep === 'select-area' || currentStep === 'enter-name' || currentStep === 'result' || currentStep === 'gateway')
           ? "url('/image/Background-2.png')"
@@ -795,7 +795,7 @@ export const PublicAIExperience: React.FC<PublicAIExperienceProps> = ({
           initial={{ opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, ease: [0.23, 1, 0.32, 1] }}
-          className="relative min-h-screen lg:h-screen w-full overflow-hidden bg-cover bg-center bg-no-repeat flex flex-col justify-between m-0 p-0"
+          className="relative h-screen h-[100dvh] w-full overflow-hidden bg-cover bg-center bg-no-repeat flex flex-col justify-between m-0 p-0"
           style={{
             backgroundImage: "url('/image/Background-2.png')",
           }}
@@ -823,7 +823,6 @@ export const PublicAIExperience: React.FC<PublicAIExperienceProps> = ({
               </button>
             </div>
           )}
-          {/* TOP SECTION: TITLE & RESPONSIVE CTA BUTTON SHIFTED DOWN TOWARDS MIDDLE */}
           {/* TOP SECTION: TITLE */}
           <div className="pt-6 sm:pt-8 lg:pt-10 pb-1 text-center z-20 space-y-1 px-4 flex flex-col items-center shrink-0">
             {isPublicView && creator.name && (
@@ -839,15 +838,15 @@ export const PublicAIExperience: React.FC<PublicAIExperienceProps> = ({
             </h1>
           </div>
 
-          {/* MAIN CENTER COMPOSITION WITH CARDS CLOSER TO WOMEN-PORTAL */}
-          <div className="relative flex-1 w-full max-w-7xl mx-auto flex items-end justify-center px-2 sm:px-6 lg:px-8 pb-2 sm:pb-6 overflow-visible">
+          {/* MAIN CENTER COMPOSITION ANCHORED DIRECTLY TO BOTTOM */}
+          <div className="relative flex-1 w-full max-w-7xl mx-auto flex items-end justify-center px-2 sm:px-6 lg:px-8 pb-0 overflow-visible">
             
             {/* LEFT FLOATING CARDS (BALANCED OPTIMAL SIZE) */}
             {/* Top Left Card: More.png */}
             <motion.div
               animate={{ y: [0, -14, 0] }}
               transition={{ duration: 4, repeat: Infinity, ease: 'easeInOut', delay: 0 }}
-              className="absolute top-[-2%] sm:top-[0%] lg:top-[1%] left-[2%] sm:left-[6%] lg:left-[10%] z-20 hover:scale-105 transition-transform duration-300 pointer-events-none"
+              className="absolute top-[6%] sm:top-[10%] lg:top-[12%] left-[2%] sm:left-[6%] lg:left-[10%] z-20 hover:scale-105 transition-transform duration-300 pointer-events-none"
             >
               <img
                 src="/image/More.png"
@@ -860,7 +859,7 @@ export const PublicAIExperience: React.FC<PublicAIExperienceProps> = ({
             <motion.div
               animate={{ y: [0, -16, 0] }}
               transition={{ duration: 4.5, repeat: Infinity, ease: 'easeInOut', delay: 0.8 }}
-              className="absolute bottom-[10%] sm:bottom-[12%] lg:bottom-[15%] left-[2%] sm:left-[6%] lg:left-[10%] z-20 hover:scale-105 transition-transform duration-300 pointer-events-none"
+              className="absolute bottom-[16%] sm:bottom-[18%] lg:bottom-[20%] left-[2%] sm:left-[6%] lg:left-[10%] z-20 hover:scale-105 transition-transform duration-300 pointer-events-none"
             >
               <img
                 src="/image/Personalized.png"
@@ -874,7 +873,7 @@ export const PublicAIExperience: React.FC<PublicAIExperienceProps> = ({
             <motion.div
               animate={{ y: [0, -15, 0] }}
               transition={{ duration: 4.2, repeat: Infinity, ease: 'easeInOut', delay: 0.4 }}
-              className="absolute top-[0%] sm:top-[2%] lg:top-[3%] right-[2%] sm:right-[6%] lg:right-[10%] z-20 hover:scale-105 transition-transform duration-300 pointer-events-none"
+              className="absolute top-[8%] sm:top-[11%] lg:top-[13%] right-[2%] sm:right-[6%] lg:right-[10%] z-20 hover:scale-105 transition-transform duration-300 pointer-events-none"
             >
               <img
                 src="/image/real%20result.png"
@@ -887,7 +886,7 @@ export const PublicAIExperience: React.FC<PublicAIExperienceProps> = ({
             <motion.div
               animate={{ y: [0, -14, 0] }}
               transition={{ duration: 3.8, repeat: Infinity, ease: 'easeInOut', delay: 1.2 }}
-              className="absolute bottom-[9%] sm:bottom-[11%] lg:bottom-[13%] right-[2%] sm:right-[6%] lg:right-[10%] z-20 hover:scale-105 transition-transform duration-300 pointer-events-none"
+              className="absolute bottom-[15%] sm:bottom-[17%] lg:bottom-[19%] right-[2%] sm:right-[6%] lg:right-[10%] z-20 hover:scale-105 transition-transform duration-300 pointer-events-none"
             >
               <img
                 src="/image/More.png"
@@ -896,17 +895,17 @@ export const PublicAIExperience: React.FC<PublicAIExperienceProps> = ({
               />
             </motion.div>
 
-            {/* CENTER MODEL IMAGE (-MT-[20PX]) & RESPONSIVE BUTTON AT BOTTOM */}
-            <div className="relative z-10 w-[86vw] max-w-[340px] sm:max-w-[460px] lg:max-w-[400px] flex flex-col items-center -mt-[20px] pb-0">
-              <div className="relative w-full flex flex-col items-center">
+            {/* CENTER MODEL IMAGE ANCHORED DIRECTLY TO THE BOTTOM */}
+            <div className="relative z-10 w-full flex flex-col items-center justify-end pb-0">
+              <div className="relative flex flex-col items-center justify-end">
                 <img
                   src="/image/women-portal.png"
                   alt="Beauty AI Match Model"
-                  className="w-full h-auto object-contain select-none pointer-events-none block"
+                  className="w-auto h-[55vh] sm:h-[62vh] lg:h-[68vh] max-h-[640px] max-w-[88vw] object-contain object-bottom select-none pointer-events-none block -mb-1"
                 />
 
-                {/* Primary Button "Start Ai Scan" at bottom (Raised by total 45px) */}
-                <div className="absolute inset-x-0 bottom-[2%] sm:bottom-[4%] -translate-y-[45px] flex flex-col items-center justify-center z-30 pointer-events-auto px-4">
+                {/* Primary Button "Start Ai Scan" at bottom */}
+                <div className="absolute inset-x-0 bottom-[36px] sm:bottom-[45px] lg:bottom-[52px] flex flex-col items-center justify-center z-30 pointer-events-auto px-4">
                   <button
                     onClick={() => setCurrentStep('camera-guide')}
                     className="rounded-full shadow-2xl hover:shadow-black/25 hover:scale-108 active:scale-95 transition-all duration-300 font-medium font-['Satoshi'] tracking-wide cursor-pointer text-xs sm:text-sm whitespace-nowrap bg-[#18181B] hover:bg-[#27272A] text-white border border-white/20"
